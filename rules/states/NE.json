@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "NE",
+  "name": { "en": "Nebraska", "es": "Nebraska" },
+  "program": { "en": "Nebraska Medicaid (expansion adults)", "es": "Medicaid de Nebraska (adultos de la expansión)" },
+  "status": "verified",
+  "as_of": "2026-11-27",
+  "summary": {
+    "en": "Nebraska started early, on May 1, 2026. At application it looks at the calendar month before you apply. At renewal it looks back over 12 months and you need at least 1 month that meets the rule (or an exemption or hardship).",
+    "es": "Nebraska empezó antes, el 1 de mayo de 2026. Al solicitar revisa el mes calendario anterior a la solicitud. En la renovación revisa 12 meses y usted necesita al menos 1 mes que cumpla la regla (o una exención o dificultad)."
+  },
+  "sources": {
+    "ne-dhhs-wr": {
+      "title": "Nebraska DHHS, Medicaid Work Requirements",
+      "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+      "publisher": "Nebraska Department of Health and Human Services",
+      "accessed": "2026-11-27"
+    }
+  },
+  "contact": {
+    "url": "https://dhhs.ne.gov/Pages/WorkRequirements.aspx",
+    "label": { "en": "Nebraska DHHS work requirements page (report through iServe, mail, phone, or a local office)", "es": "Página de requisitos de trabajo de Nebraska DHHS (reporte por iServe, correo, teléfono u oficina local)" }
+  },
+  "overrides": {
+    "start_date": {
+      "value": "2026-05-01",
+      "note": { "en": "Checks for current members began with coverage periods ending on or after July 31, 2026.", "es": "Las revisiones de los miembros actuales empezaron con los periodos de cobertura que terminan a partir del 31 de julio de 2026." },
+      "source": "ne-dhhs-wr", "as_of": "2026-11-27", "verified": true
+    },
+    "application_lookback": {
+      "value": { "months": 1, "consecutive": true },
+      "note": { "en": "The review period is the calendar month before you apply. Exemptions can count in the month you apply or the month before.", "es": "El periodo de revisión es el mes calendario anterior a la solicitud. Las exenciones pueden contar en el mes de la solicitud o en el anterior." },
+      "source": "ne-dhhs-wr", "as_of": "2026-11-27", "verified": true
+    },
+    "renewal_review": {
+      "value": { "months_required": 1, "window_months": 12 },
+      "note": { "en": "The review period at renewal is 12 months. You need at least one month that meets the rule, an exemption, or a hardship since your last renewal.", "es": "El periodo de revisión en la renovación es de 12 meses. Necesita al menos un mes que cumpla la regla, una exención o una dificultad desde su última renovación." },
+      "source": "ne-dhhs-wr", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "hardship_options": {
+    "unemployment_county": {
+      "value": "adopted",
+      "note": { "en": "Nebraska has applied a county unemployment hardship (Dawson County from February 1, 2026).", "es": "Nebraska ha aplicado una dificultad por desempleo en un condado (condado de Dawson desde el 1 de febrero de 2026)." },
+      "source": "ne-dhhs-wr", "as_of": "2026-11-27", "verified": true
+    },
+    "disaster_county": {
+      "value": "adopted",
+      "note": { "en": "Nebraska has listed wildfire and severe-weather hardship counties for set months in 2026.", "es": "Nebraska ha publicado condados con dificultad por incendios y clima severo para ciertos meses de 2026." },
+      "source": "ne-dhhs-wr", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "rule_notes": {
+    "frail_sud": {
+      "note": { "en": "Nebraska publishes a Medically Frail and SUD Exemptions Process document (updated September 14, 2026) on the same page.", "es": "Nebraska publica un documento sobre el proceso de exenciones por fragilidad médica y trastorno por uso de sustancias (actualizado el 14 de septiembre de 2026) en la misma página." },
+      "source": "ne-dhhs-wr", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "extra_rules": []
+}

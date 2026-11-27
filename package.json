@@ -1,0 +1,14 @@
+{
+  "name": "hours-wallet",
+  "version": "0.1.2",
+  "description": "A private, on-device Medicaid work-requirement hours log, exemption screener and proof packet (static PWA, English and Spanish).",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate-rules": "node scripts/validate-rules.mjs"
+  }
+}

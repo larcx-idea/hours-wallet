@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "ID",
+  "name": { "en": "Idaho", "es": "Idaho" },
+  "program": { "en": "Idaho Medicaid expansion", "es": "Expansión de Medicaid de Idaho" },
+  "status": "verified",
+  "as_of": "2026-11-27",
+  "summary": {
+    "en": "Idaho reviews coverage periods ending on or after January 1, 2027. Applicants show 3 months of qualifying activity. Members show 3 months within each 6-month certification period.",
+    "es": "Idaho revisa los periodos de cobertura que terminan a partir del 1 de enero de 2027. Los solicitantes muestran 3 meses de actividad que califica. Los miembros muestran 3 meses dentro de cada periodo de certificación de 6 meses."
+  },
+  "sources": {
+    "id-dhw-expansion": {
+      "title": "Idaho Department of Health and Welfare, Medicaid Expansion",
+      "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/medicaid-expansion",
+      "publisher": "Idaho Department of Health and Welfare",
+      "accessed": "2026-11-27"
+    }
+  },
+  "contact": {
+    "url": "https://healthandwelfare.idaho.gov/services-programs/medicaid-health/medicaid-expansion",
+    "phone": "877-456-1233",
+    "label": { "en": "Idaho DHW (idalink portal or phone)", "es": "Idaho DHW (portal idalink o teléfono)" }
+  },
+  "overrides": {
+    "start_date": {
+      "value": "2027-01-01",
+      "note": { "en": "Reviews begin for coverage periods ending on or after January 1, 2027.", "es": "Las revisiones empiezan para periodos de cobertura que terminan a partir del 1 de enero de 2027." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    },
+    "application_lookback": {
+      "value": { "months": 3, "consecutive": true },
+      "note": { "en": "Applicants must show three months of qualifying activity.", "es": "Los solicitantes deben mostrar tres meses de actividad que califica." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    },
+    "renewal_review": {
+      "value": { "months_required": 3, "window_months": 6 },
+      "note": { "en": "Participants show three months of compliance within their current six-month certification period.", "es": "Los participantes muestran tres meses de cumplimiento dentro de su periodo de certificación actual de seis meses." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "hardship_options": {
+    "inpatient": {
+      "value": "adopted",
+      "note": { "en": "Idaho lists recent hospitalization, nursing facility stays, and serious outpatient care.", "es": "Idaho incluye hospitalización reciente, estancias en centros de enfermería y atención ambulatoria grave." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    },
+    "medical_travel": {
+      "value": "adopted",
+      "note": { "en": "Idaho lists extended out-of-community travel for serious medical care.", "es": "Idaho incluye viajes prolongados fuera de la comunidad por atención médica grave." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    },
+    "disaster_county": {
+      "value": "unknown",
+      "note": { "en": "Idaho calls disaster-county exemptions state-reserved.", "es": "Idaho describe las exenciones por condado en desastre como reservadas al estado." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    },
+    "unemployment_county": {
+      "value": "unknown",
+      "note": { "en": "Idaho calls high-unemployment-county exemptions state-reserved.", "es": "Idaho describe las exenciones por condado con alto desempleo como reservadas al estado." },
+      "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "rule_notes": {},
+  "income_note": {
+    "note": { "en": "Idaho's page describes the income option as household income of at least $580 per month.", "es": "La página de Idaho describe la opción de ingresos como ingresos del hogar de al menos $580 al mes." },
+    "source": "id-dhw-expansion", "as_of": "2026-11-27", "verified": true
+  },
+  "extra_rules": []
+}

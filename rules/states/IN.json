@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "IN",
+  "name": { "en": "Indiana", "es": "Indiana" },
+  "program": { "en": "Healthy Indiana Plan (HIP)", "es": "Healthy Indiana Plan (HIP)" },
+  "status": "partial",
+  "as_of": "2026-11-27",
+  "summary": {
+    "en": "Indiana starts January 1, 2027. New applicants: the 3 months before the application month. Members: any 3 months since the last redetermination. The state checks every 3 months and HIP renews every 6 months.",
+    "es": "Indiana empieza el 1 de enero de 2027. Solicitantes nuevos: los 3 meses antes del mes de solicitud. Miembros: cualquier 3 meses desde la última redeterminación. El estado revisa cada 3 meses y HIP se renueva cada 6 meses."
+  },
+  "sources": {
+    "in-fssa-members": {
+      "title": "Indiana FSSA, HIP work requirements: information for HIP members",
+      "url": "https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members",
+      "publisher": "Indiana Family and Social Services Administration",
+      "accessed": "2026-11-27"
+    }
+  },
+  "contact": {
+    "url": "https://www.in.gov/fssa/hip/hip-work-requirements/info-for-hip-members",
+    "phone": "1-800-403-0864",
+    "label": { "en": "Indiana FSSA (Benefits Portal, phone, mail, or local DFR office)", "es": "Indiana FSSA (portal de beneficios, teléfono, correo u oficina local de DFR)" }
+  },
+  "overrides": {
+    "start_date": {
+      "value": "2027-01-01",
+      "note": { "en": "Applies to applications and redeterminations started on or after January 1, 2027.", "es": "Aplica a solicitudes y redeterminaciones iniciadas a partir del 1 de enero de 2027." },
+      "source": "in-fssa-members", "as_of": "2026-11-27", "verified": true
+    },
+    "application_lookback": {
+      "value": { "months": 3, "consecutive": true },
+      "note": { "en": "The lookback period is the three months before the application month.", "es": "El periodo de revisión son los tres meses anteriores al mes de solicitud." },
+      "source": "in-fssa-members", "as_of": "2026-11-27", "verified": true
+    },
+    "renewal_review": {
+      "value": { "months_required": 3, "window_months": 6 },
+      "note": { "en": "Indiana says members must meet the rule in any three months since the last redetermination. How long that window is depends on your case: an example on Indiana's page describes a 12-month look-back that includes the redetermination month. Hours Wallet highlights only the 6 months before your renewal, which is stricter: 3 met months there also count in Indiana's wider window. Keep records for every month you can.", "es": "Indiana dice que los miembros deben cumplir la regla en cualquier tres meses desde la última redeterminación. La duración de ese periodo depende de su caso: un ejemplo en la página de Indiana describe un periodo de revisión de 12 meses que incluye el mes de redeterminación. Hours Wallet resalta solo los 6 meses antes de su renovación, lo cual es más estricto: 3 meses cumplidos ahí también cuentan en el periodo más amplio de Indiana. Guarde comprobantes de todos los meses que pueda." },
+      "source": "in-fssa-members", "as_of": "2026-11-27", "verified": false
+    },
+    "check_every_months": {
+      "value": 3,
+      "note": { "en": "The state checks every three months.", "es": "El estado revisa cada tres meses." },
+      "source": "in-fssa-members", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "hardship_options": {},
+  "rule_notes": {
+    "pregnant_postpartum": {
+      "note": { "en": "Indiana: pregnant, or 12 months or less since a pregnancy ended.", "es": "Indiana: embarazada, o 12 meses o menos desde que terminó un embarazo." },
+      "source": "in-fssa-members", "as_of": "2026-11-27", "verified": true
+    },
+    "incarcerated": {
+      "note": { "en": "Indiana: in jail or prison, or released in the last 90 days.", "es": "Indiana: en la cárcel o prisión, o liberado en los últimos 90 días." },
+      "source": "in-fssa-members", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "extra_rules": []
+}

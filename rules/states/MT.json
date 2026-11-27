@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "MT",
+  "name": { "en": "Montana", "es": "Montana" },
+  "program": { "en": "Montana Medicaid (expansion adults)", "es": "Medicaid de Montana (adultos de la expansión)" },
+  "status": "unverified",
+  "as_of": "2026-11-27",
+  "summary": {
+    "en": "We have not yet confirmed Montana's choices (look-back months, how many months at renewal, hardship options) from an official page. The federal minimum rules are shown. If you know Montana's rules, please open a pull request with the source.",
+    "es": "Todavía no hemos confirmado las decisiones de Montana (meses de revisión, cuántos meses en la renovación, opciones de dificultad) en una página oficial. Se muestran las reglas federales mínimas. Si conoce las reglas de Montana, abra un pull request con la fuente."
+  },
+  "sources": {
+    "mt-dphhs": {
+      "title": "Montana Department of Public Health and Human Services",
+      "url": "https://dphhs.mt.gov/",
+      "publisher": "Montana DPHHS",
+      "accessed": "2026-11-27"
+    }
+  },
+  "contact": {
+    "url": "https://dphhs.mt.gov/",
+    "label": { "en": "Montana DPHHS", "es": "Montana DPHHS" }
+  },
+  "overrides": {},
+  "hardship_options": {},
+  "rule_notes": {},
+  "extra_rules": []
+}

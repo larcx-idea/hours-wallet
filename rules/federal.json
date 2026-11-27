@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "US",
+  "name": { "en": "Federal baseline (any state)", "es": "Norma federal básica (cualquier estado)" },
+  "as_of": "2026-11-27",
+  "notes": {
+    "en": "Built from the text of the law. CMS was required to publish an interim final rule by June 1, 2026 that can add detail (for example, who counts as medically frail). Check your state's notices for the final word.",
+    "es": "Basado en el texto de la ley. CMS debía publicar una regla final provisional antes del 1 de junio de 2026 que puede agregar detalles (por ejemplo, quién cuenta como médicamente frágil). Revise los avisos de su estado para la información definitiva."
+  },
+  "sources": {
+    "pl119-21-71119": {
+      "title": "Public Law 119-21 (H.R. 1, 2025), sec. 71119, adding Social Security Act sec. 1902(xx): Medicaid community engagement requirement",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "publisher": "U.S. Government Publishing Office",
+      "accessed": "2026-11-27"
+    },
+    "pl119-21-71107": {
+      "title": "Public Law 119-21 (H.R. 1, 2025), sec. 71107: eligibility redeterminations every 6 months for expansion adults",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "publisher": "U.S. Government Publishing Office",
+      "accessed": "2026-11-27"
+    },
+    "kff-2025-07-30": {
+      "title": "KFF, A Closer Look at the Work Requirement Provisions in the 2025 Federal Budget Reconciliation Law (July 30, 2025)",
+      "url": "https://www.kff.org/medicaid/issue-brief/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/",
+      "publisher": "KFF",
+      "accessed": "2026-11-27"
+    }
+  },
+  "thresholds": {
+    "hours_per_month": 80,
+    "minimum_wage": 7.25,
+    "income_per_month": 580,
+    "source": "pl119-21-71119",
+    "cite": "SSA 1902(xx)(2)(A)-(F)",
+    "as_of": "2026-11-27",
+    "verified": true,
+    "note": {
+      "en": "80 hours of work, community service, a work program, or a mix of these and school, OR monthly income of at least the federal minimum wage ($7.25) times 80 hours = $580.",
+      "es": "80 horas de trabajo, servicio comunitario, un programa de trabajo, o una combinación de estos y estudios, O ingresos mensuales de al menos el salario mínimo federal ($7.25) por 80 horas = $580."
+    }
+  },
+  "timeline": {
+    "start_date": "2027-01-01",
+    "renewal_every_months": 6,
+    "check_every_months": null,
+    "cure_days": 30,
+    "application_lookback": { "months": null, "months_min": 1, "months_max": 3, "consecutive": true },
+    "renewal_review": { "months_required": null, "months_required_min": 1, "window_months": null }
+  },
+  "provenance": {
+    "start_date": {
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(1) and (xx)(11)", "as_of": "2026-11-27", "verified": true,
+      "note": {
+        "en": "States must start no later than the first quarter after December 31, 2026 (January 1, 2027). A state may start earlier. HHS may give a state that shows a good-faith effort extra time, but not past December 31, 2028.",
+        "es": "Los estados deben empezar a más tardar el primer trimestre después del 31 de diciembre de 2026 (1 de enero de 2027). Un estado puede empezar antes. HHS puede dar más tiempo a un estado que demuestre un esfuerzo de buena fe, pero no después del 31 de diciembre de 2028."
+      }
+    },
+    "renewal_every_months": {
+      "source": "pl119-21-71107", "cite": "SSA 1902(e)(14)(L)", "as_of": "2026-11-27", "verified": true,
+      "note": {
+        "en": "Renewals scheduled on or after January 1, 2027 happen every 6 months for expansion adults (American Indian and Alaska Native enrollees are excluded from this rule).",
+        "es": "Las renovaciones programadas a partir del 1 de enero de 2027 ocurren cada 6 meses para los adultos de la expansión (los inscritos indígenas americanos y nativos de Alaska están excluidos de esta regla)."
+      }
+    },
+    "cure_days": {
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(6)(A)(ii)", "as_of": "2026-11-27", "verified": true,
+      "note": {
+        "en": "If the state cannot verify you, it must send a notice and give you 30 calendar days, starting the day you receive the notice, to show you meet the rule or are exempt. Coverage continues during those 30 days. You keep the right to a fair hearing.",
+        "es": "Si el estado no puede verificarlo, debe enviarle un aviso y darle 30 días calendario, a partir del día en que recibe el aviso, para demostrar que cumple o que está exento. La cobertura continúa durante esos 30 días. Usted conserva el derecho a una audiencia imparcial."
+      }
+    },
+    "application_lookback": {
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(1)(A)", "as_of": "2026-11-27", "verified": true,
+      "note": {
+        "en": "When you apply, the state checks 1 to 3 consecutive months right before the month you apply. Each state picks the number.",
+        "es": "Cuando usted solicita, el estado revisa de 1 a 3 meses consecutivos justo antes del mes de la solicitud. Cada estado elige el número."
+      }
+    },
+    "renewal_review": {
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(1)(B) and (xx)(4)", "as_of": "2026-11-27", "verified": true,
+      "note": {
+        "en": "While enrolled, you must meet the rule in 1 or more months (the state picks how many, not necessarily in a row) between renewals. States may check more often.",
+        "es": "Mientras esté inscrito, debe cumplir la regla en 1 o más meses (el estado elige cuántos, no necesariamente seguidos) entre renovaciones. Los estados pueden revisar con más frecuencia."
+      }
+    }
+  },
+  "questions": [
+    { "id": "age", "section": "basics", "type": "number", "min": 0, "max": 120, "text": { "en": "How old are you?", "es": "¿Cuántos años tiene?" } },
+    { "id": "expansion", "section": "basics", "type": "yesno",
+      "text": { "en": "Do you get Medicaid as an adult through your state's Medicaid expansion (or a similar waiver program such as Georgia Pathways)?", "es": "¿Recibe Medicaid como adulto a través de la expansión de Medicaid de su estado (o un programa similar como Georgia Pathways)?" },
+      "help": { "en": "If you get Medicaid because of a disability, a pregnancy, or as a parent with very low income, you may be in a different group. Not sure? Pick Not sure.", "es": "Si recibe Medicaid por una discapacidad, un embarazo o como padre o madre con ingresos muy bajos, puede estar en otro grupo. ¿No está seguro? Elija No estoy seguro." } },
+    { "id": "medicare", "section": "basics", "type": "yesno", "text": { "en": "Do you have Medicare (Part A or Part B)?", "es": "¿Tiene Medicare (Parte A o Parte B)?" } },
+    { "id": "pregnant", "section": "family", "type": "yesno", "text": { "en": "Are you pregnant, or getting postpartum Medicaid after a pregnancy?", "es": "¿Está embarazada o recibe Medicaid de posparto después de un embarazo?" } },
+    { "id": "child13", "section": "family", "type": "yesno", "text": { "en": "Are you the parent, guardian, caretaker relative, or family caregiver of a dependent child age 13 or younger?", "es": "¿Es usted padre, madre, tutor, pariente a cargo o cuidador familiar de un niño dependiente de 13 años o menos?" } },
+    { "id": "care_disabled", "section": "family", "type": "yesno", "text": { "en": "Are you the parent, guardian, caretaker relative, or family caregiver of a person with a disability?", "es": "¿Es usted padre, madre, tutor, pariente a cargo o cuidador familiar de una persona con discapacidad?" } },
+    { "id": "disabled", "section": "health", "type": "yesno", "text": { "en": "Are you blind or do you have a disability (for example, you get SSI or SSDI, or were found disabled)?", "es": "¿Es usted ciego o tiene una discapacidad (por ejemplo, recibe SSI o SSDI, o fue declarado discapacitado)?" } },
+    { "id": "adl", "section": "health", "type": "yesno", "text": { "en": "Do you have a physical, intellectual, or developmental disability that makes it much harder to do daily activities such as bathing, dressing, eating, or getting around?", "es": "¿Tiene una discapacidad física, intelectual o del desarrollo que le dificulta mucho las actividades diarias como bañarse, vestirse, comer o moverse?" } },
+    { "id": "mental", "section": "health", "type": "yesno", "text": { "en": "Do you have a mental health condition that seriously limits your daily life?", "es": "¿Tiene una condición de salud mental que limita seriamente su vida diaria?" } },
+    { "id": "sud", "section": "health", "type": "yesno", "text": { "en": "Do you have a substance use disorder?", "es": "¿Tiene un trastorno por uso de sustancias?" } },
+    { "id": "complex", "section": "health", "type": "yesno", "text": { "en": "Do you have a serious or complex medical condition?", "es": "¿Tiene una condición médica grave o compleja?" },
+      "help": { "en": "For example, active cancer treatment, a condition needing dialysis, or another condition your clinician considers serious or complex.", "es": "Por ejemplo, tratamiento activo contra el cáncer, una condición que requiere diálisis u otra condición que su proveedor médico considere grave o compleja." } },
+    { "id": "treatment", "section": "health", "type": "yesno", "text": { "en": "Are you in a drug or alcohol treatment and rehabilitation program?", "es": "¿Está en un programa de tratamiento y rehabilitación por drogas o alcohol?" } },
+    { "id": "tribal", "section": "status", "type": "yesno", "text": { "en": "Are you American Indian or Alaska Native (a tribal member, an Urban Indian, or eligible for Indian Health Service care)?", "es": "¿Es usted indígena americano o nativo de Alaska (miembro de una tribu, indígena urbano o elegible para el Servicio de Salud Indígena)?" } },
+    { "id": "veteran", "section": "status", "type": "yesno", "text": { "en": "Are you a veteran with a VA disability rating of total (100%)?", "es": "¿Es usted veterano con una calificación de discapacidad total (100%) del VA?" } },
+    { "id": "foster", "section": "status", "type": "yesno", "text": { "en": "Were you in foster care when you turned 18, and are you under 26 now?", "es": "¿Estaba en cuidado de crianza (foster care) al cumplir 18 años y ahora tiene menos de 26?" } },
+    { "id": "tanf", "section": "status", "type": "yesno", "text": { "en": "Do you get TANF cash assistance and follow its work rules?", "es": "¿Recibe asistencia en efectivo de TANF y cumple con sus reglas de trabajo?" } },
+    { "id": "snap_work", "section": "status", "type": "yesno", "text": { "en": "Is your household getting SNAP (food stamps), and do SNAP work rules apply to you (you are not exempt from them)?", "es": "¿Su hogar recibe SNAP (cupones de alimentos) y le aplican las reglas de trabajo de SNAP (no está exento de ellas)?" } },
+    { "id": "jail", "section": "status", "type": "yesno", "text": { "en": "Are you in jail or prison now, or were you released in the last 3 months?", "es": "¿Está en la cárcel o prisión ahora, o salió en los últimos 3 meses?" } },
+    { "id": "student", "section": "ways", "type": "yesno", "text": { "en": "Are you enrolled at least half-time in college or a career and technical education program?", "es": "¿Está inscrito al menos a medio tiempo en la universidad o en un programa de educación técnica y profesional?" } },
+    { "id": "seasonal", "section": "ways", "type": "yesno", "text": { "en": "Are you a seasonal worker (most of your work happens in certain seasons)?", "es": "¿Es usted trabajador de temporada (la mayor parte de su trabajo ocurre en ciertas temporadas)?" } },
+    { "id": "inpatient", "section": "hardship", "type": "yesno", "text": { "en": "In a month you need to count, were you in a hospital, nursing facility, or inpatient psychiatric care?", "es": "En un mes que necesita contar, ¿estuvo en un hospital, centro de enfermería o atención psiquiátrica como paciente internado?" } },
+    { "id": "disaster", "section": "hardship", "type": "yesno", "text": { "en": "Do you live in a county with a federal emergency or disaster declaration?", "es": "¿Vive en un condado con una declaración federal de emergencia o desastre?" } },
+    { "id": "unemployment", "section": "hardship", "type": "yesno", "text": { "en": "Do you live in a county with high unemployment (8% or more, or 1.5 times the national rate)?", "es": "¿Vive en un condado con alto desempleo (8% o más, o 1.5 veces la tasa nacional)?" } },
+    { "id": "travel", "section": "hardship", "type": "yesno", "text": { "en": "Do you or your dependent have to travel outside your community for a long time to get care for a serious or complex medical condition?", "es": "¿Usted o su dependiente tienen que viajar fuera de su comunidad por mucho tiempo para recibir atención por una condición médica grave o compleja?" } }
+  ],
+  "rules": [
+    { "id": "age_under_19", "kind": "not_subject", "when": { "q": "age", "lt": 19 },
+      "title": { "en": "Under 19", "es": "Menor de 19 años" },
+      "explain": { "en": "The rule covers adults 19 through 64.", "es": "La regla cubre a adultos de 19 a 64 años." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(3)(A)(i)(II)(aa); (xx)(9)(A)(i)", "as_of": "2026-11-27", "verified": true },
+    { "id": "age_65_plus", "kind": "not_subject", "when": { "q": "age", "gte": 65 },
+      "title": { "en": "65 or older", "es": "65 años o más" },
+      "explain": { "en": "The rule covers adults 19 through 64.", "es": "La regla cubre a adultos de 19 a 64 años." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(i)(II)(bb)", "as_of": "2026-11-27", "verified": true },
+    { "id": "medicare", "kind": "not_subject", "when": { "q": "medicare", "is": "yes" },
+      "title": { "en": "Has Medicare", "es": "Tiene Medicare" },
+      "explain": { "en": "People entitled to or enrolled in Medicare Part A or B are deemed to meet the rule.", "es": "Las personas con derecho a Medicare Parte A o B, o inscritas en ellas, se consideran en cumplimiento." },
+      "proof": { "en": "Your Medicare card or Medicare letter.", "es": "Su tarjeta de Medicare o una carta de Medicare." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(3)(A)(i)(II)(bb)", "as_of": "2026-11-27", "verified": true },
+    { "id": "not_expansion", "kind": "not_subject", "when": { "q": "expansion", "is": "no" },
+      "title": { "en": "Possibly a different Medicaid group", "es": "Posiblemente otro grupo de Medicaid" },
+      "explain": { "en": "The rule applies to the adult expansion group and similar waiver coverage. Ask your state which group you are in before you rely on this.", "es": "La regla aplica al grupo de adultos de la expansión y a coberturas similares por exención. Pregunte a su estado en qué grupo está antes de confiar en esto." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(i)", "as_of": "2026-11-27", "verified": true },
+    { "id": "pregnant_postpartum", "kind": "exemption", "when": { "q": "pregnant", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "Pregnant or postpartum", "es": "Embarazo o posparto" },
+      "explain": { "en": "Pregnant people and people entitled to postpartum Medicaid are excluded.", "es": "Las personas embarazadas y las que tienen derecho a Medicaid de posparto están excluidas." },
+      "proof": { "en": "A clinician note confirming pregnancy or delivery date.", "es": "Una nota de su proveedor médico que confirme el embarazo o la fecha del parto." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(IX)", "as_of": "2026-11-27", "verified": true },
+    { "id": "caregiver_child", "kind": "exemption", "when": { "q": "child13", "is": "yes" }, "letter": "caregiver_attestation",
+      "title": { "en": "Caregiver of a child 13 or younger", "es": "Cuidador de un niño de 13 años o menos" },
+      "explain": { "en": "Parents, guardians, caretaker relatives, and family caregivers of a dependent child 13 years of age and under are excluded.", "es": "Los padres, tutores, parientes a cargo y cuidadores familiares de un niño dependiente de 13 años o menos están excluidos." },
+      "proof": { "en": "Caregiver attestation; the child's birth certificate or school record if asked.", "es": "Declaración de cuidador; el acta de nacimiento o registro escolar del niño si se lo piden." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(III)", "as_of": "2026-11-27", "verified": true },
+    { "id": "caregiver_disabled", "kind": "exemption", "when": { "q": "care_disabled", "is": "yes" }, "letter": "caregiver_attestation",
+      "title": { "en": "Caregiver of a person with a disability", "es": "Cuidador de una persona con discapacidad" },
+      "explain": { "en": "Parents, guardians, caretaker relatives, and family caregivers (as defined in the RAISE Family Caregivers Act) of a disabled individual are excluded.", "es": "Los padres, tutores, parientes a cargo y cuidadores familiares (según la ley RAISE Family Caregivers Act) de una persona con discapacidad están excluidos." },
+      "proof": { "en": "Caregiver attestation, and a clinician or agency note about the person you care for if asked.", "es": "Declaración de cuidador y, si se la piden, una nota médica o de una agencia sobre la persona que cuida." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(III)", "as_of": "2026-11-27", "verified": true },
+    { "id": "frail_disabled", "kind": "exemption", "when": { "q": "disabled", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "Blind or disabled", "es": "Ciego o con discapacidad" },
+      "explain": { "en": "People who are blind or disabled (as defined for SSI) count as medically frail.", "es": "Las personas ciegas o con discapacidad (según la definición de SSI) cuentan como médicamente frágiles." },
+      "proof": { "en": "An SSI/SSDI award letter, or a clinician statement.", "es": "Una carta de aprobación de SSI/SSDI o una declaración de su proveedor médico." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(V)(aa)", "as_of": "2026-11-27", "verified": true },
+    { "id": "frail_adl", "kind": "exemption", "when": { "q": "adl", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "Disability that limits daily activities", "es": "Discapacidad que limita las actividades diarias" },
+      "explain": { "en": "A physical, intellectual, or developmental disability that significantly impairs one or more activities of daily living counts as medically frail.", "es": "Una discapacidad física, intelectual o del desarrollo que afecta significativamente una o más actividades de la vida diaria cuenta como fragilidad médica." },
+      "proof": { "en": "A clinician statement.", "es": "Una declaración de su proveedor médico." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(V)(dd)", "as_of": "2026-11-27", "verified": true },
+    { "id": "frail_mental", "kind": "exemption", "when": { "q": "mental", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "Disabling mental disorder", "es": "Trastorno mental incapacitante" },
+      "explain": { "en": "A disabling mental disorder counts as medically frail.", "es": "Un trastorno mental incapacitante cuenta como fragilidad médica." },
+      "proof": { "en": "A clinician statement.", "es": "Una declaración de su proveedor médico." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(V)(cc)", "as_of": "2026-11-27", "verified": true },
+    { "id": "frail_sud", "kind": "exemption", "when": { "q": "sud", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "Substance use disorder", "es": "Trastorno por uso de sustancias" },
+      "explain": { "en": "A substance use disorder counts as medically frail.", "es": "Un trastorno por uso de sustancias cuenta como fragilidad médica." },
+      "proof": { "en": "A clinician or treatment provider statement.", "es": "Una declaración de su proveedor médico o de tratamiento." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(V)(bb)", "as_of": "2026-11-27", "verified": true },
+    { "id": "frail_complex", "kind": "exemption", "when": { "q": "complex", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "Serious or complex medical condition", "es": "Condición médica grave o compleja" },
+      "explain": { "en": "A serious or complex medical condition counts as medically frail. The federal rule defines the details.", "es": "Una condición médica grave o compleja cuenta como fragilidad médica. La regla federal define los detalles." },
+      "proof": { "en": "A clinician statement.", "es": "Una declaración de su proveedor médico." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(V)(ee)", "as_of": "2026-11-27", "verified": true },
+    { "id": "treatment_program", "kind": "exemption", "when": { "q": "treatment", "is": "yes" }, "letter": "clinician_frailty",
+      "title": { "en": "In a drug or alcohol treatment program", "es": "En un programa de tratamiento por drogas o alcohol" },
+      "explain": { "en": "People participating in a drug addiction or alcoholic treatment and rehabilitation program (as defined for SNAP) are excluded.", "es": "Las personas que participan en un programa de tratamiento y rehabilitación por adicción a drogas o alcohol (según la definición de SNAP) están excluidas." },
+      "proof": { "en": "A letter from the treatment program.", "es": "Una carta del programa de tratamiento." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(VII)", "as_of": "2026-11-27", "verified": true },
+    { "id": "tribal", "kind": "exemption", "when": { "q": "tribal", "is": "yes" },
+      "title": { "en": "American Indian or Alaska Native", "es": "Indígena americano o nativo de Alaska" },
+      "explain": { "en": "Indians, Urban Indians, California Indians, and people determined eligible for Indian Health Service care are excluded.", "es": "Los indígenas, indígenas urbanos, indígenas de California y las personas elegibles para el Servicio de Salud Indígena están excluidos." },
+      "proof": { "en": "Tribal enrollment document or IHS eligibility record.", "es": "Documento de inscripción tribal o registro de elegibilidad del IHS." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(II)", "as_of": "2026-11-27", "verified": true },
+    { "id": "veteran_total", "kind": "exemption", "when": { "q": "veteran", "is": "yes" },
+      "title": { "en": "Veteran rated totally disabled", "es": "Veterano con discapacidad total" },
+      "explain": { "en": "Veterans with a disability rated as total are excluded.", "es": "Los veteranos con una discapacidad calificada como total están excluidos." },
+      "proof": { "en": "Your VA rating decision letter.", "es": "Su carta de decisión de calificación del VA." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(IV)", "as_of": "2026-11-27", "verified": true },
+    { "id": "former_foster", "kind": "exemption", "when": { "q": "foster", "is": "yes" },
+      "title": { "en": "Former foster youth under 26", "es": "Joven que estuvo en cuidado de crianza, menor de 26" },
+      "explain": { "en": "People in the former foster care youth group (under 26) are excluded.", "es": "Las personas del grupo de jóvenes que estuvieron en cuidado de crianza (menores de 26) están excluidas." },
+      "proof": { "en": "A foster care verification letter from the child welfare agency.", "es": "Una carta de verificación de cuidado de crianza de la agencia de bienestar infantil." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(I)", "as_of": "2026-11-27", "verified": true },
+    { "id": "snap_tanf", "kind": "exemption", "when": { "any": [ { "q": "tanf", "is": "yes" }, { "q": "snap_work", "is": "yes" } ] },
+      "title": { "en": "Meeting TANF or SNAP work rules", "es": "Cumple con las reglas de trabajo de TANF o SNAP" },
+      "explain": { "en": "People complying with TANF work rules, or in a SNAP household and not exempt from SNAP work rules, are excluded.", "es": "Las personas que cumplen las reglas de trabajo de TANF, o que están en un hogar con SNAP y no están exentas de las reglas de trabajo de SNAP, están excluidas." },
+      "proof": { "en": "Your SNAP or TANF approval or compliance notice.", "es": "Su aviso de aprobación o cumplimiento de SNAP o TANF." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(VI)", "as_of": "2026-11-27", "verified": true },
+    { "id": "incarcerated", "kind": "exemption", "when": { "q": "jail", "is": "yes" },
+      "title": { "en": "In jail or prison, or released in the last 3 months", "es": "En la cárcel o prisión, o liberado en los últimos 3 meses" },
+      "explain": { "en": "Inmates of a public institution are excluded, and anyone who was an inmate at any point in the 3 months before a month is deemed to meet the rule for that month.", "es": "Los internos de una institución pública están excluidos, y quien estuvo internado en algún momento de los 3 meses anteriores a un mes se considera en cumplimiento ese mes." },
+      "proof": { "en": "Release paperwork showing the release date.", "es": "Documentos de liberación con la fecha de salida." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(9)(A)(ii)(VIII); (xx)(3)(A)(ii)", "as_of": "2026-11-27", "verified": true },
+    { "id": "inpatient", "kind": "hardship_option", "when": { "q": "inpatient", "is": "yes" },
+      "title": { "en": "Short-term hardship: hospital or facility stay", "es": "Dificultad temporal: estancia en hospital o centro" },
+      "explain": { "en": "A state may count a month with inpatient hospital, nursing facility, ICF/IID, or inpatient psychiatric care as met, if you ask. This is a state option.", "es": "Un estado puede contar como cumplido un mes con atención hospitalaria, en centro de enfermería, ICF/IID o psiquiátrica como paciente internado, si usted lo pide. Es una opción del estado." },
+      "proof": { "en": "Discharge papers showing the dates.", "es": "Papeles de alta con las fechas." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(3)(B)(ii)(I)", "as_of": "2026-11-27", "verified": true },
+    { "id": "disaster_county", "kind": "hardship_option", "when": { "q": "disaster", "is": "yes" },
+      "title": { "en": "Short-term hardship: disaster county", "es": "Dificultad temporal: condado en desastre" },
+      "explain": { "en": "A state may count months as met when you live in a county under a presidential emergency or disaster declaration. This is a state option.", "es": "Un estado puede contar meses como cumplidos cuando usted vive en un condado con declaración presidencial de emergencia o desastre. Es una opción del estado." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(3)(B)(ii)(II)(aa)", "as_of": "2026-11-27", "verified": true },
+    { "id": "unemployment_county", "kind": "hardship_option", "when": { "q": "unemployment", "is": "yes" },
+      "title": { "en": "Short-term hardship: high-unemployment county", "es": "Dificultad temporal: condado con alto desempleo" },
+      "explain": { "en": "With federal approval, a state may count months as met in a county with unemployment at or above the lesser of 8% or 1.5 times the national rate. This is a state option.", "es": "Con aprobación federal, un estado puede contar meses como cumplidos en un condado con desempleo igual o mayor al menor entre 8% o 1.5 veces la tasa nacional. Es una opción del estado." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(3)(B)(ii)(II)(bb)", "as_of": "2026-11-27", "verified": true },
+    { "id": "medical_travel", "kind": "hardship_option", "when": { "q": "travel", "is": "yes" },
+      "title": { "en": "Short-term hardship: travel for medical care", "es": "Dificultad temporal: viaje por atención médica" },
+      "explain": { "en": "A state may count a month as met, if you ask, when you or your dependent must travel outside your community for an extended time for care not available locally. This is a state option.", "es": "Un estado puede contar un mes como cumplido, si usted lo pide, cuando usted o su dependiente deben viajar fuera de su comunidad por un tiempo prolongado para recibir atención que no está disponible localmente. Es una opción del estado." },
+      "proof": { "en": "Appointment or treatment records showing the dates and location.", "es": "Registros de citas o tratamiento con fechas y lugar." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(3)(B)(ii)(III)", "as_of": "2026-11-27", "verified": true },
+    { "id": "student", "kind": "compliance_path", "when": { "q": "student", "is": "yes" }, "letter": "school_enrollment",
+      "title": { "en": "School at least half-time counts", "es": "Estudiar al menos a medio tiempo cuenta" },
+      "explain": { "en": "Each month you are enrolled at least half-time in an educational program meets the rule on its own.", "es": "Cada mes que esté inscrito al menos a medio tiempo en un programa educativo cumple la regla por sí solo." },
+      "proof": { "en": "An enrollment verification letter from the school.", "es": "Una carta de verificación de inscripción de la escuela." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(2)(D); (xx)(9)(B)", "as_of": "2026-11-27", "verified": true },
+    { "id": "seasonal", "kind": "compliance_path", "when": { "q": "seasonal", "is": "yes" },
+      "title": { "en": "Seasonal workers can average income", "es": "Los trabajadores de temporada pueden promediar ingresos" },
+      "explain": { "en": "A seasonal worker meets the rule if average monthly income over the preceding 6 months is at least $580. Hours Wallet shows this average on each month.", "es": "Un trabajador de temporada cumple la regla si el ingreso mensual promedio de los 6 meses anteriores es al menos $580. Hours Wallet muestra este promedio en cada mes." },
+      "source": "pl119-21-71119", "cite": "SSA 1902(xx)(2)(G)", "as_of": "2026-11-27", "verified": true }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "IA",
+  "name": { "en": "Iowa", "es": "Iowa" },
+  "program": { "en": "Iowa Health and Wellness Plan (IHAWP)", "es": "Iowa Health and Wellness Plan (IHAWP)" },
+  "status": "partial",
+  "as_of": "2026-11-27",
+  "summary": {
+    "en": "Iowa starts December 1, 2026 for new applicants (the month right before you apply). Current members are checked at renewals from February 2027 and need any 2 months in the review period.",
+    "es": "Iowa empieza el 1 de diciembre de 2026 para solicitantes nuevos (el mes justo antes de la solicitud). Los miembros actuales se revisan en las renovaciones desde febrero de 2027 y necesitan cualquier 2 meses del periodo de revisión."
+  },
+  "sources": {
+    "ia-hhs-ce": {
+      "title": "Iowa HHS, IHAWP community engagement requirements",
+      "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+      "publisher": "Iowa Department of Health and Human Services",
+      "accessed": "2026-11-27"
+    }
+  },
+  "contact": {
+    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan/ihawp-community-engagement-requirements",
+    "phone": "1-877-347-5678",
+    "label": { "en": "Iowa HHS (Community Engagement Portal, phone, fax, or local office)", "es": "Iowa HHS (portal de participación comunitaria, teléfono, fax u oficina local)" }
+  },
+  "overrides": {
+    "start_date": {
+      "value": "2026-12-01",
+      "note": { "en": "New applicants: applications on or after December 1, 2026. Current members: renewal dates on or after February 2027.", "es": "Solicitantes nuevos: solicitudes a partir del 1 de diciembre de 2026. Miembros actuales: fechas de renovación a partir de febrero de 2027." },
+      "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": true
+    },
+    "application_lookback": {
+      "value": { "months": 1, "consecutive": true },
+      "note": { "en": "Applicants must meet the requirement for the month immediately preceding their application month.", "es": "Los solicitantes deben cumplir el requisito en el mes inmediatamente anterior al mes de solicitud." },
+      "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": true
+    },
+    "renewal_review": {
+      "value": { "months_required": 2, "window_months": 6 },
+      "note": { "en": "Members must meet the requirement for any two months during the review period. Iowa does not say how long the review period is; Hours Wallet assumes the 6 months since your last renewal.", "es": "Los miembros deben cumplir el requisito en cualquier dos meses del periodo de revisión. Iowa no dice cuánto dura el periodo; Hours Wallet asume los 6 meses desde su última renovación." },
+      "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": false
+    }
+  },
+  "hardship_options": {},
+  "rule_notes": {
+    "caregiver_child": {
+      "note": { "en": "Iowa lists caregivers of a child under 14 or a person with a disability.", "es": "Iowa incluye a cuidadores de un niño menor de 14 años o de una persona con discapacidad." },
+      "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": true
+    },
+    "pregnant_postpartum": {
+      "note": { "en": "Iowa: pregnant, or received postpartum Medicaid coverage within the last 12 months.", "es": "Iowa: embarazada, o recibió cobertura de Medicaid de posparto en los últimos 12 meses." },
+      "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": true
+    },
+    "snap_tanf": {
+      "note": { "en": "Iowa names SNAP or FIP (Iowa's TANF program) work requirements.", "es": "Iowa menciona los requisitos de trabajo de SNAP o FIP (el programa TANF de Iowa)." },
+      "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "income_note": {
+    "note": { "en": "Iowa: if you earn less than $580 a month, your proof must show the number of hours you work.", "es": "Iowa: si gana menos de $580 al mes, su comprobante debe mostrar el número de horas que trabaja." },
+    "source": "ia-hhs-ce", "as_of": "2026-11-27", "verified": true
+  },
+  "extra_rules": []
+}

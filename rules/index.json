@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "federal": "federal.json",
+  "states": [
+    { "id": "AR", "file": "states/AR.json" },
+    { "id": "GA", "file": "states/GA.json" },
+    { "id": "ID", "file": "states/ID.json" },
+    { "id": "IN", "file": "states/IN.json" },
+    { "id": "IA", "file": "states/IA.json" },
+    { "id": "MT", "file": "states/MT.json" },
+    { "id": "NE", "file": "states/NE.json" }
+  ]
+}

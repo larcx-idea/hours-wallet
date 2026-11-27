@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "GA",
+  "name": { "en": "Georgia", "es": "Georgia" },
+  "program": { "en": "Georgia Pathways to Coverage", "es": "Georgia Pathways to Coverage" },
+  "status": "verified",
+  "as_of": "2026-11-27",
+  "summary": {
+    "en": "Georgia Pathways already requires 80 hours a month. From January 1, 2027 the federal rules apply, including the $580 income option. Applicants need at least the month right before they apply. Members keep it up every month of enrollment, checked at the annual renewal.",
+    "es": "Georgia Pathways ya exige 80 horas al mes. Desde el 1 de enero de 2027 aplican las reglas federales, incluida la opción de ingresos de $580. Los solicitantes necesitan al menos el mes justo antes de la solicitud. Los miembros deben cumplir cada mes de inscripción, con revisión en la renovación anual."
+  },
+  "sources": {
+    "ga-pathways-hr1": {
+      "title": "Georgia Pathways, H.R. 1 Changes to Pathways",
+      "url": "https://pathways.georgia.gov/hr-1-changes-pathways",
+      "publisher": "State of Georgia",
+      "accessed": "2026-11-27"
+    }
+  },
+  "contact": {
+    "url": "https://pathways.georgia.gov/",
+    "phone": "(404) 656-4507",
+    "label": { "en": "Georgia Pathways (Gateway portal or DFCS office)", "es": "Georgia Pathways (portal Gateway u oficina de DFCS)" }
+  },
+  "overrides": {
+    "start_date": {
+      "value": "2027-01-01",
+      "note": { "en": "Current members are unaffected until their 2027 renewal. Pathways had its own 80-hour rule before 2027.", "es": "Los miembros actuales no se ven afectados hasta su renovación de 2027. Pathways tenía su propia regla de 80 horas antes de 2027." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    },
+    "application_lookback": {
+      "value": { "months": 1, "consecutive": true },
+      "note": { "en": "Applicants complete community engagement for at least one month immediately before the month of application.", "es": "Los solicitantes deben cumplir con la participación comunitaria al menos un mes inmediatamente antes del mes de solicitud." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    },
+    "renewal_review": {
+      "value": { "months_required": 12, "window_months": 12 },
+      "note": { "en": "Members complete community engagement during each month of enrollment, reviewed at annual renewal.", "es": "Los miembros cumplen la participación comunitaria durante cada mes de inscripción, revisada en la renovación anual." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    },
+    "renewal_every_months": {
+      "value": 12,
+      "note": { "en": "Georgia describes an annual renewal for Pathways.", "es": "Georgia describe una renovación anual para Pathways." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "hardship_options": {
+    "inpatient": {
+      "value": "adopted",
+      "note": { "en": "Georgia lists inpatient care as a short-term hardship.", "es": "Georgia incluye la atención como paciente internado como dificultad temporal." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    },
+    "medical_travel": {
+      "value": "adopted",
+      "note": { "en": "Georgia lists extended travel for serious medical treatment.", "es": "Georgia incluye viajes prolongados para tratamiento médico grave." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    },
+    "disaster_county": {
+      "value": "unknown",
+      "note": { "en": "Georgia lists disaster counties but says this needs CMS approval.", "es": "Georgia incluye condados en desastre pero dice que requiere aprobación de CMS." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    },
+    "unemployment_county": {
+      "value": "unknown",
+      "note": { "en": "Georgia lists high-unemployment counties but says this needs CMS approval.", "es": "Georgia incluye condados con alto desempleo pero dice que requiere aprobación de CMS." },
+      "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+    }
+  },
+  "rule_notes": {},
+  "income_note": {
+    "note": { "en": "Georgia: the $580 income option is new in 2027, and income must stay under 100% of the federal poverty level to stay in Pathways.", "es": "Georgia: la opción de ingresos de $580 es nueva en 2027, y los ingresos deben mantenerse por debajo del 100% del nivel federal de pobreza para seguir en Pathways." },
+    "source": "ga-pathways-hr1", "as_of": "2026-11-27", "verified": true
+  },
+  "extra_rules": []
+}

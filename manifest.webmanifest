@@ -1,0 +1,17 @@
+{
+  "name": "Hours Wallet: Medicaid work-hours log",
+  "short_name": "Hours Wallet",
+  "description": "A private, on-device log for the Medicaid work requirement: hours, gig income, volunteer and school time, an exemption screener and a proof packet PDF. English and Spanish.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f4",
+  "theme_color": "#0b5f63",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
