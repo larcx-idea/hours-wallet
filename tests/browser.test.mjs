@@ -20,7 +20,13 @@ async function withApp(fn) {
   const server = makeServer(undefined, (url) => requested.push(url.pathname));
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const origin = `http://127.0.0.1:${server.address().port}`;
-  const browser = await launchChrome(chrome);
+  let browser;
+  try {
+    browser = await launchChrome(chrome);
+  } catch (err) {
+    server.close(); // otherwise the open server keeps the test process alive forever
+    throw err;
+  }
   const offsite = [];
   const errors = [];
   browser.on((msg) => {

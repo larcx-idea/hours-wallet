@@ -29,7 +29,8 @@ export async function launchChrome(chromePath) {
   ], { stdio: 'ignore' });
   const portFile = join(dir, 'DevToolsActivePort');
   let port = null;
-  for (let i = 0; i < 150 && !port; i++) {
+  // A cold Chrome start on a CI runner can take well over 15 s, so wait up to 60 s.
+  for (let i = 0; i < 600 && !port; i++) {
     await sleep(100);
     if (existsSync(portFile)) {
       const first = readFileSync(portFile, 'utf8').split('\n')[0].trim();
@@ -38,7 +39,8 @@ export async function launchChrome(chromePath) {
   }
   if (!port) {
     proc.kill('SIGKILL');
-    throw new Error('Chrome did not start');
+    try { rmSync(dir, { recursive: true, force: true, maxRetries: 3 }); } catch { /* ignore */ }
+    throw new Error('Chrome did not start within 60 s');
   }
   const targets = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
   const page = targets.find((t) => t.type === 'page');
